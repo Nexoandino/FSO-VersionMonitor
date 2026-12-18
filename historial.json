@@ -3,6 +3,13 @@
     "Applications Manager": {
       "cambios": [
         {
+          "de": "183001",
+          "a": "183002",
+          "fecha": "December 16, 2026",
+          "detectado": "2026-12-18T18:03+00:00",
+          "seguridad": true
+        },
+        {
           "de": "183000",
           "a": "183001",
           "fecha": "November 21, 2026",
@@ -45,10 +52,10 @@
           "seguridad": false
         }
       ],
-      "detectado": "2026-11-24T22:59+00:00",
-      "version": "183001",
-      "fecha": "November 21, 2026",
-      "seguridad": false,
+      "detectado": "2026-12-18T18:03+00:00",
+      "version": "183002",
+      "fecha": "December 16, 2026",
+      "seguridad": true,
       "url": "https://www.manageengine.com/products/applications_manager/release-notes.html",
       "snippet": null,
       "modo": null
@@ -87,6 +94,13 @@
     },
     "OpManager Complete 12.9": {
       "cambios": [
+        {
+          "de": "12.9.206",
+          "a": "12.9.207",
+          "fecha": "December 18, 2026",
+          "detectado": "2026-12-18T18:03+00:00",
+          "seguridad": true
+        },
         {
           "de": "12.9.205",
           "a": "12.9.206",
@@ -151,9 +165,9 @@
           "seguridad": true
         }
       ],
-      "detectado": "2026-12-02T11:44+00:00",
-      "version": "12.9.206",
-      "fecha": "December 01, 2026",
+      "detectado": "2026-12-18T18:03+00:00",
+      "version": "12.9.207",
+      "fecha": "December 18, 2026",
       "seguridad": true,
       "url": "https://www.manageengine.com/network-monitoring/help/read-me-complete.html",
       "snippet": null,
@@ -193,6 +207,13 @@
     },
     "NetFlow Analyzer": {
       "cambios": [
+        {
+          "de": "12.9.206",
+          "a": "12.9.207",
+          "fecha": "December 18, 2026",
+          "detectado": "2026-12-18T18:03+00:00",
+          "seguridad": true
+        },
         {
           "de": "12.9.205",
           "a": "12.9.206",
@@ -243,9 +264,9 @@
           "seguridad": false
         }
       ],
-      "detectado": "2026-12-02T11:44+00:00",
-      "version": "12.9.206",
-      "fecha": "December 01, 2026",
+      "detectado": "2026-12-18T18:03+00:00",
+      "version": "12.9.207",
+      "fecha": "December 18, 2026",
       "seguridad": true,
       "url": "https://www.manageengine.com/products/netflow/readme.html",
       "snippet": null,
@@ -253,6 +274,13 @@
     },
     "Firewall Analyzer": {
       "cambios": [
+        {
+          "de": "12.9.205",
+          "a": "12.9.207",
+          "fecha": "December 18, 2026",
+          "detectado": "2026-12-18T18:03+00:00",
+          "seguridad": true
+        },
         {
           "de": "12.9.204",
           "a": "12.9.205",
@@ -289,9 +317,9 @@
           "seguridad": true
         }
       ],
-      "detectado": "2026-11-20T18:42+00:00",
-      "version": "12.9.205",
-      "fecha": "November 20, 2026",
+      "detectado": "2026-12-18T18:03+00:00",
+      "version": "12.9.207",
+      "fecha": "December 18, 2026",
       "seguridad": true,
       "url": "https://www.manageengine.com/products/firewall/readme.html",
       "snippet": null,
@@ -299,6 +327,13 @@
     },
     "Network Configuration Manager": {
       "cambios": [
+        {
+          "de": "12.9.205",
+          "a": "12.9.207",
+          "fecha": "December 18, 2026",
+          "detectado": "2026-12-18T18:03+00:00",
+          "seguridad": false
+        },
         {
           "de": "12.9.203",
           "a": "12.9.205",
@@ -328,16 +363,23 @@
           "seguridad": false
         }
       ],
-      "detectado": "2026-11-20T18:42+00:00",
-      "version": "12.9.205",
-      "fecha": "November 20, 2026",
-      "seguridad": true,
+      "detectado": "2026-12-18T18:03+00:00",
+      "version": "12.9.207",
+      "fecha": "December 18, 2026",
+      "seguridad": false,
       "url": "https://www.manageengine.com/network-configuration-manager/release-notes.html",
       "snippet": null,
       "modo": null
     },
     "OpUtils": {
       "cambios": [
+        {
+          "de": "12.9.205",
+          "a": "12.9.207",
+          "fecha": "December 18, 2026",
+          "detectado": "2026-12-18T18:03+00:00",
+          "seguridad": true
+        },
         {
           "de": "12.9.203",
           "a": "12.9.205",
@@ -374,9 +416,9 @@
           "seguridad": false
         }
       ],
-      "detectado": "2026-11-20T18:42+00:00",
-      "version": "12.9.205",
-      "fecha": "November 20, 2026",
+      "detectado": "2026-12-18T18:03+00:00",
+      "version": "12.9.207",
+      "fecha": "December 18, 2026",
       "seguridad": true,
       "url": "https://www.manageengine.com/products/oputils/read-me.html",
       "snippet": null,
@@ -490,6 +532,65 @@
     }
   },
   "ejecuciones": [
+    {
+      "fecha": "2026-12-18T18:03+00:00",
+      "ok": 10,
+      "errores": 0,
+      "avisos_fallidos": 0,
+      "cambios": 6,
+      "detalle": [
+        {
+          "nombre": "Applications Manager",
+          "estado": "ok",
+          "mensaje": "183002"
+        },
+        {
+          "nombre": "OpManager 12.8",
+          "estado": "ok",
+          "mensaje": "12.9.112"
+        },
+        {
+          "nombre": "OpManager Complete 12.9",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "OpManager Nexus (FSO)",
+          "estado": "ok",
+          "mensaje": "12.9.112"
+        },
+        {
+          "nombre": "NetFlow Analyzer",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "Firewall Analyzer",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "Network Configuration Manager",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "OpUtils",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "DNS-DHCP-IPAM",
+          "estado": "ok",
+          "mensaje": "6501"
+        },
+        {
+          "nombre": "Site24x7",
+          "estado": "ok",
+          "mensaje": "December 11, 2026 | Cloud Tencent Cloud Enhancement Minimize troubleshooting time in Tencent Cloud with Dependency View "
+        }
+      ]
+    },
     {
       "fecha": "2026-12-17T18:19+00:00",
       "ok": 10,
@@ -3914,65 +4015,6 @@
     },
     {
       "fecha": "2026-10-26T19:03+00:00",
-      "ok": 10,
-      "errores": 0,
-      "avisos_fallidos": 0,
-      "cambios": 0,
-      "detalle": [
-        {
-          "nombre": "Applications Manager",
-          "estado": "ok",
-          "mensaje": "182700"
-        },
-        {
-          "nombre": "OpManager 12.8",
-          "estado": "ok",
-          "mensaje": "12.9.110"
-        },
-        {
-          "nombre": "OpManager Complete 12.9",
-          "estado": "ok",
-          "mensaje": "12.9.201"
-        },
-        {
-          "nombre": "OpManager Nexus (FSO)",
-          "estado": "ok",
-          "mensaje": "12.9.110"
-        },
-        {
-          "nombre": "NetFlow Analyzer",
-          "estado": "ok",
-          "mensaje": "12.9.201"
-        },
-        {
-          "nombre": "Firewall Analyzer",
-          "estado": "ok",
-          "mensaje": "12.9.201"
-        },
-        {
-          "nombre": "Network Configuration Manager",
-          "estado": "ok",
-          "mensaje": "12.9.200"
-        },
-        {
-          "nombre": "OpUtils",
-          "estado": "ok",
-          "mensaje": "12.9.200"
-        },
-        {
-          "nombre": "DNS-DHCP-IPAM",
-          "estado": "ok",
-          "mensaje": "6500"
-        },
-        {
-          "nombre": "Site24x7",
-          "estado": "ok",
-          "mensaje": "October 22, 2026 | Internet Services Secure your DNS monitoring with DoH support The DNS Server monitor supports DNS ov"
-        }
-      ]
-    },
-    {
-      "fecha": "2026-10-25T16:58+00:00",
       "ok": 10,
       "errores": 0,
       "avisos_fallidos": 0,
