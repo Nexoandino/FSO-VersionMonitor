@@ -445,6 +445,13 @@
     "Site24x7": {
       "cambios": [
         {
+          "de": "December 11, 2026 | Cloud Tencent Cloud Enhancement Minimize troubleshooting time in Tencent Cloud with Dependency View ",
+          "a": "December 16, 2026 | Cloud Hetzner Cloud Identify and resolve Hetzner Cloud issues faster with centralized monitoring Red",
+          "fecha": "December 16, 2026",
+          "detectado": "2026-12-29T20:43+00:00",
+          "seguridad": false
+        },
+        {
           "de": "December 1, 2026 | AWS Track cloud metric usage with greater visibility Monitor CloudWatch API, Log Insights, and Athen",
           "a": "December 11, 2026 | Cloud Tencent Cloud Enhancement Minimize troubleshooting time in Tencent Cloud with Dependency View ",
           "fecha": "December 11, 2026",
@@ -522,16 +529,75 @@
           "seguridad": false
         }
       ],
-      "detectado": "2026-12-15T10:44+00:00",
-      "version": "December 11, 2026 | Cloud Tencent Cloud Enhancement Minimize troubleshooting time in Tencent Cloud with Dependency View ",
-      "fecha": "December 11, 2026",
+      "detectado": "2026-12-29T20:43+00:00",
+      "version": "December 16, 2026 | Cloud Hetzner Cloud Identify and resolve Hetzner Cloud issues faster with centralized monitoring Red",
+      "fecha": "December 16, 2026",
       "seguridad": false,
       "url": "https://www.site24x7.com/whats-new-in-site24x7.html",
-      "snippet": "Cloud Tencent Cloud Enhancement Minimize troubleshooting time in Tencent Cloud with Dependency View Visualize connections between CVM instances, CBS volumes, Elastic IPs, and NAT Gateways with Depende",
+      "snippet": "Cloud Hetzner Cloud Identify and resolve Hetzner Cloud issues faster with centralized monitoring Reduce troubleshooting time with a unified view of your Hetzner Cloud infrastructure. Track server perf",
       "modo": "novedades"
     }
   },
   "ejecuciones": [
+    {
+      "fecha": "2026-12-29T20:43+00:00",
+      "ok": 10,
+      "errores": 0,
+      "avisos_fallidos": 0,
+      "cambios": 1,
+      "detalle": [
+        {
+          "nombre": "Applications Manager",
+          "estado": "ok",
+          "mensaje": "183002"
+        },
+        {
+          "nombre": "OpManager 12.8",
+          "estado": "ok",
+          "mensaje": "12.9.112"
+        },
+        {
+          "nombre": "OpManager Complete 12.9",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "OpManager Nexus (FSO)",
+          "estado": "ok",
+          "mensaje": "12.9.112"
+        },
+        {
+          "nombre": "NetFlow Analyzer",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "Firewall Analyzer",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "Network Configuration Manager",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "OpUtils",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "DNS-DHCP-IPAM",
+          "estado": "ok",
+          "mensaje": "6501"
+        },
+        {
+          "nombre": "Site24x7",
+          "estado": "ok",
+          "mensaje": "December 16, 2026 | Cloud Hetzner Cloud Identify and resolve Hetzner Cloud issues faster with centralized monitoring Red"
+        }
+      ]
+    },
     {
       "fecha": "2026-12-28T23:18+00:00",
       "ok": 10,
@@ -3960,65 +4026,6 @@
       "errores": 0,
       "avisos_fallidos": 0,
       "cambios": 0,
-      "detalle": [
-        {
-          "nombre": "Applications Manager",
-          "estado": "ok",
-          "mensaje": "182900"
-        },
-        {
-          "nombre": "OpManager 12.8",
-          "estado": "ok",
-          "mensaje": "12.9.110"
-        },
-        {
-          "nombre": "OpManager Complete 12.9",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "OpManager Nexus (FSO)",
-          "estado": "ok",
-          "mensaje": "12.9.110"
-        },
-        {
-          "nombre": "NetFlow Analyzer",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "Firewall Analyzer",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "Network Configuration Manager",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "OpUtils",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "DNS-DHCP-IPAM",
-          "estado": "ok",
-          "mensaje": "6500"
-        },
-        {
-          "nombre": "Site24x7",
-          "estado": "ok",
-          "mensaje": "November 03, 2026 | Third-Party Integrations Keep your HaloITSM CMDB up to date with automated inventory sync Sync your "
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-05T20:29+00:00",
-      "ok": 10,
-      "errores": 0,
-      "avisos_fallidos": 0,
-      "cambios": 6,
       "detalle": [
         {
           "nombre": "Applications Manager",
