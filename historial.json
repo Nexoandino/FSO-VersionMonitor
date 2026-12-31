@@ -540,6 +540,65 @@
   },
   "ejecuciones": [
     {
+      "fecha": "2026-12-31T20:29+00:00",
+      "ok": 10,
+      "errores": 0,
+      "avisos_fallidos": 0,
+      "cambios": 0,
+      "detalle": [
+        {
+          "nombre": "Applications Manager",
+          "estado": "ok",
+          "mensaje": "183002"
+        },
+        {
+          "nombre": "OpManager 12.8",
+          "estado": "ok",
+          "mensaje": "12.9.112"
+        },
+        {
+          "nombre": "OpManager Complete 12.9",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "OpManager Nexus (FSO)",
+          "estado": "ok",
+          "mensaje": "12.9.112"
+        },
+        {
+          "nombre": "NetFlow Analyzer",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "Firewall Analyzer",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "Network Configuration Manager",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "OpUtils",
+          "estado": "ok",
+          "mensaje": "12.9.207"
+        },
+        {
+          "nombre": "DNS-DHCP-IPAM",
+          "estado": "ok",
+          "mensaje": "6501"
+        },
+        {
+          "nombre": "Site24x7",
+          "estado": "ok",
+          "mensaje": "December 16, 2026 | Cloud Hetzner Cloud Identify and resolve Hetzner Cloud issues faster with centralized monitoring Red"
+        }
+      ]
+    },
+    {
       "fecha": "2026-12-30T23:36+00:00",
       "ok": 10,
       "errores": 0,
@@ -3963,65 +4022,6 @@
     },
     {
       "fecha": "2026-11-08T18:15+00:00",
-      "ok": 10,
-      "errores": 0,
-      "avisos_fallidos": 0,
-      "cambios": 0,
-      "detalle": [
-        {
-          "nombre": "Applications Manager",
-          "estado": "ok",
-          "mensaje": "182900"
-        },
-        {
-          "nombre": "OpManager 12.8",
-          "estado": "ok",
-          "mensaje": "12.9.110"
-        },
-        {
-          "nombre": "OpManager Complete 12.9",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "OpManager Nexus (FSO)",
-          "estado": "ok",
-          "mensaje": "12.9.110"
-        },
-        {
-          "nombre": "NetFlow Analyzer",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "Firewall Analyzer",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "Network Configuration Manager",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "OpUtils",
-          "estado": "ok",
-          "mensaje": "12.9.203"
-        },
-        {
-          "nombre": "DNS-DHCP-IPAM",
-          "estado": "ok",
-          "mensaje": "6500"
-        },
-        {
-          "nombre": "Site24x7",
-          "estado": "ok",
-          "mensaje": "November 03, 2026 | Third-Party Integrations Keep your HaloITSM CMDB up to date with automated inventory sync Sync your "
-        }
-      ]
-    },
-    {
-      "fecha": "2026-11-07T17:57+00:00",
       "ok": 10,
       "errores": 0,
       "avisos_fallidos": 0,
